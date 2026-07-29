@@ -1,0 +1,31 @@
+print("_"*50)
+print("     welcome  to  your  in  my  world  ")
+print("-"*50)
+
+valid = True
+
+password = "Python123"
+
+if password == input("Enter password:- "):
+  print("Password is correct")
+else:
+  print("Password is incorrect")
+  valid = False
+  print(" ")
+
+if valid:
+  age = int(input("Enter your age:- "))
+  if age >= 18:
+    print("Adult")
+    print("You can play ahead")
+  else:
+    print("Minner")
+    print("You cannot play further")
+    valid = False
+    print(" ")
+if valid:
+  marks = int(input("enter your marks:- "))
+  if marks >=35:
+    print(" PASS ")
+  else:
+    print(" FAIL ")
