@@ -1,6 +1,6 @@
-print("-"*70)
+print("-"*80)
 print("       WELCOME   TO  IN    QUADRATIC    EQUATION   CALCULATOR    ")
-print("-"*70)
+print("-"*80)
 a = float(input("write coeffecient of x^2= "))
 b = float(input("write coeffeciect of x = "))
 c = float(input("constant term = "))
